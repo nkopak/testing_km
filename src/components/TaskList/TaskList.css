@@ -1,0 +1,16 @@
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #666666;
+  font-style: italic;
+  background-color: white;
+  border: 1px dashed #e0e0e0;
+  border-radius: 8px;
+}
+
